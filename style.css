@@ -1,0 +1,238 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: white;
+  text-align: center;
+
+  background:
+    radial-gradient(
+      circle at 20% 30%,
+      rgba(7, 99, 247, 0.25) 0%,
+      transparent 20%
+    ),
+    radial-gradient(
+      circle at 80% 70%,
+      rgba(96, 165, 250, 0.2) 0%,
+      transparent 20%
+    ),
+    radial-gradient(
+      circle at 60% 20%,
+      rgba(37, 99, 235, 0.25) 0%,
+      transparent 30%
+    ),
+    linear-gradient(135deg, #1252e6, #3e6df0, #80fbff);
+
+  background-attachment: fixed;
+}
+
+.mindmap {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.center img {
+  width: 150px;
+  border-radius: 50%;
+  border: 4px solid white;
+}
+
+.node {
+  position: absolute;
+  padding: 15px 25px;
+  background: #0034a5;
+  color: white;
+  text-decoration: none;
+  border-radius: 30px;
+  transition: 0.3s;
+}
+
+.node:hover {
+  background: #1e40af;
+  transform: scale(1.1);
+}
+
+.node-1 {
+  top: 33%;
+  left: 25%;
+}
+
+.node-2 {
+  top: 33%;
+  right: 25%;
+}
+
+.node-3 {
+  bottom: 25%;
+}
+.project img {
+  width: 100%;
+  max-width: 700px; /* maximale breedte */
+  height: auto; /* behoudt verhouding */
+
+  border: 4px solid #60a5fa; /* lichtblauwe border */
+  border-radius: 15px;
+
+  margin-bottom: 20px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+.project-row {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  margin-bottom: 60px;
+  flex-wrap: wrap; /* zorgt dat het mobiel werkt */
+}
+
+.project-row.reverse {
+  flex-direction: row-reverse;
+}
+
+.project-row img {
+  width: 100%;
+  max-width: 400px;
+  border: 4px solid #60a5fa;
+  border-radius: 15px;
+  box-shadow: 0 0 30px rgba(96, 165, 250, 0.4);
+}
+
+.project-text {
+  flex: 1;
+  min-width: 250px;
+  text-align: left;
+}
+.profile-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.profile-card {
+  background: white;
+  color: #1e293b;
+  width: 100%;
+  max-width: 500px;
+  padding: 40px 30px;
+  border-radius: 25px;
+  text-align: center;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.profile-img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid #60a5fa;
+  margin-bottom: 20px;
+}
+
+.profile-card h1 {
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  color: #64748b;
+  margin-bottom: 30px;
+}
+
+.profile-info {
+  text-align: left;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.label {
+  font-weight: bold;
+}
+
+.value {
+  text-align: right;
+}
+
+.profile-card .back-button {
+  margin-top: 30px;
+  display: inline-block;
+  background: #1e40af;
+  color: white;
+}
+.learning-section {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.learning-section h1 {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.learning-intro {
+  max-width: 700px;
+  margin: 0 auto 60px auto;
+  opacity: 0.9;
+}
+
+.learning-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.learning-card {
+  background: rgba(0, 0, 40, 0.6);
+  backdrop-filter: blur(10px);
+  padding: 30px;
+  width: 260px;
+  border-radius: 20px;
+  transition: 0.3s ease;
+  color: white;
+}
+
+.learning-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 30px rgba(96, 165, 250, 0.5);
+}
+
+.learning-card img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+.learning-card h2 {
+  margin-bottom: 10px;
+}
+
+.learning-card p {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.back-button {
+  display: inline-block;
+  margin-top: 60px;
+  padding: 12px 25px;
+  background: #1e40af;
+  border-radius: 30px;
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+}
+
+.back-button:hover {
+  background: #2563eb;
+  transform: scale(1.05);
+}
